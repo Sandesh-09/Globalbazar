@@ -1,0 +1,388 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Navbar Styles */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 1rem;
+    color: white;
+}
+
+nav img {
+    cursor: pointer;
+}
+
+nav h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+    transition: 0.3s;
+}
+
+.fa-cart-shopping {
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Main Page Styles */
+.mainPage {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background-color: #fff;
+    margin-bottom: 2rem;
+}
+
+.mainPage img {
+    width: 50%;
+    height: auto;
+}
+
+.mainPage .text h1 {
+    font-size: 40px;
+    color: #333;
+}
+
+.mainPage .text h2 {
+    font-size: 20px;
+    color: #666;
+}
+
+.mainPage button {
+    padding: 0.8rem 2rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.mainPage button:hover {
+    background-color: #555;
+}
+
+/* Men's and Women's Wear Sections */
+.cardMen, .cardgirl {
+    margin: 2rem 0;
+    padding: 2rem;
+    background-color: #f9f9f9;
+}
+
+.cardMen h1, .cardgirl h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.card {
+    display: flex;
+    justify-content: space-around;
+}
+
+.card .crd {
+    background-color: #fff;
+    padding: 1rem;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card .crd img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.card .crd h3 {
+    margin-top: 1rem;
+    font-size: 18px;
+}
+
+.card .crd button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.card .crd button:hover {
+    background-color: #555;
+}
+
+/* Blog Section */
+.blogContent {
+    margin: 2rem 0;
+    padding: 2rem;
+    background-color: #fff;
+}
+
+.blogContent h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.trd {
+    display: flex;
+    justify-content: space-around;
+}
+
+.trending {
+    width: 45%;
+    text-align: center;
+}
+
+.trending img {
+    width: 100%;
+    height: auto;
+}
+
+.trending h3 {
+    margin: 1rem 0;
+    font-size: 20px;
+}
+
+.trending a {
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.trending a:hover {
+    background-color: #555;
+}
+
+/* About Section */
+.about {
+    background-color: #f4f4f4;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.aboutText h1 {
+    font-size: 40px;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.aboutText p {
+    font-size: 20px;
+    color: #666;
+}
+
+.aboutus {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+}
+
+.aboutus img {
+    width: 40%;
+    height: auto;
+}
+
+.dumiText {
+    width: 50%;
+    padding: 1rem;
+}
+
+.dumiText h1 {
+    font-size: 30px;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* Contact Section */
+.contact {
+    background-color: #333;
+    color: white;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 30px;
+}
+
+.contact p {
+    font-size: 18px;
+    margin-bottom: 2rem;
+}
+
+.connect {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.connectText {
+    width: 50%;
+}
+
+.connectText h1 {
+    font-size: 24px;
+    margin-bottom: 1rem;
+}
+
+.connect img {
+    width: 40%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 18px;
+}
+
+/* Auth Modal Styles */
+.auth-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.auth-modal-content {
+    background-color: white;
+    padding: 2rem;
+    width: 400px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.auth-form {
+    display: none;
+}
+
+.auth-form h1 {
+    margin-bottom: 1rem;
+    font-size: 24px;
+    color: #333;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-form button:hover {
+    background-color: #555;
+}
+
+.toggle-link {
+    margin-top: 1rem;
+    cursor: pointer;
+    color: #007BFF;
+}
+
+.toggle-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mainPage {
+        flex-direction: column;
+    }
+
+    .mainPage img {
+        width: 100%;
+    }
+
+    .aboutus {
+        flex-direction: column;
+    }
+
+    .connect {
+        flex-direction: column;
+    }
+
+    .connect img {
+        width: 80%;
+        margin-top: 2rem;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .trd {
+        flex-direction: column;
+    }
+
+    .trending {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+}

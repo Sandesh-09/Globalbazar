@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globalbazaar.com</title>
+    <link rel="stylesheet" href="index2.css">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Navbar -->
+        <nav>
+            <a href="/global.logo.jpeg">
+                <img src="/global.logo.jpeg" width="100" height="100" alt="Globalbazaar Logo">
+            </a>
+            <div class="logo">
+                <h1><b>Globalbazaar</b></h1>
+            </div>
+            <ul>
+                <li>
+                    <a href="#" id="home">Home</a>
+                    <a href="#" id="shop">Shops</a>
+                    <a href="#" id="blog">Blog</a>
+                    <a href="#" id="about">About</a>
+                    <a href="#" id="contact">Contact</a>
+                    <a href="#" id="login">Log In</a>
+                    <a href="#" id="signup">Sign Up</a>
+                    <i onclick="addItem()" class="fa-sharp fa-solid fa-cart-shopping"></i>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Page -->
+        <div class="mainPage">
+            <div class="text">
+                <h2>Trends...</h2>
+                <h1 class="heads">Our Best Buys</h1>
+                <h2>The best products, hand-picked by our experts</h2>
+                <h2><b>Super Value Deals</b></h2>
+                <h2><b>On All Products</b></h2>
+                <button>Shop Now ></button>
+            </div>
+            <img src="m3.png" alt="Main Product Image">
+        </div>
+
+        <!-- Men's Wear Section -->
+        <div class="cardMen">
+            <div class="head">
+                <h1>Trends <span>Men's Wear</span></h1>
+            </div>
+            <div class="card" id="item1">
+                <div class="crd">
+                    <img src="srt1.webp" alt="Shirt 1" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Cotton Trending Shirt</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button onclick="add(item1)">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="crd">
+                    <img src="srt2.webp" alt="Shirt 2" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Cotton Trending Shirt</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add To Cart</button>
+                    </div>
+                </div>
+                <div class="crd">
+                    <img src="srt6.webp" alt="Shirt 3" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Cotton Trending Shirt</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Women's Wear Section -->
+        <div class="cardgirl">
+            <div class="head">
+                <h1>Trends <span>Women's Wear</span></h1>
+            </div>
+            <div class="card">
+                <div class="crd">
+                    <img src="wn6.webp" alt="Women's Wear 1" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Trending Girl Tops</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add To Cart</button>
+                    </div>
+                </div>
+                <div class="crd">
+                    <img src="wn4.webp" alt="Women's Wear 2" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Trending Girl Tops</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add To Cart</button>
+                    </div>
+                </div>
+                <div class="crd">
+                    <img src="wn5.webp" alt="Women's Wear 3" onclick="showCard(this)">
+                    <div class="txt">
+                        <h3>Trending Girl Tops</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i><br>
+                        <button>Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Blog Section -->
+        <div class="blogContent">
+            <div class="head">
+                <h1>Trends Top <span>Blogs</span></h1>
+            </div>
+            <div class="trd">
+                <div class="trending">
+                    <img src="tr1.webp" alt="Trending Blog">
+                    <div class="txt">
+                        <h3>Trending Girl Clothes</h3><br>
+                        <p>Explore the ultimate guide for girl’s fashion trends in 2024...</p><br>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="trending">
+                    <img src="tr3.webp" alt="Trending Blog">
+                    <div class="txt">
+                        <h3>Trending Boys Clothes</h3> <br>
+                        <p>Discover the latest trends in boys' fashion for 2024...</p><br>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="about">
+            <div class="aboutText">
+                <h1>#Know Us...</h1>
+                <p>Welcome to Globalbazaar, where fashion meets passion...</p>
+            </div>
+            <div class="aboutus">
+                <img src="lap.png" alt="About Us Image">
+                <div class="dumiText">
+                    <h1>What Sets Us Apart?</h1>
+                    <p>Curated Selection | Customer-Centric Approach | Innovation and Sustainability</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact">
+            <div class="contactBanner">
+                <h1>#Let's Connect</h1>
+                <p>We’d love to hear from you!</p>
+            </div>
+            <div class="connect">
+                <div class="connectText">
+                    <h1>Visit Our Office or Contact Us Today</h1>
+                    <p>Address: D-Block, Bangalore, India</p>
+                    <p>Email: contact@globalbazaar.com</p>
+                    <p>Phone: 9939900011</p>
+                </div>
+                <img src="map.PNG" alt="Map Location">
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer">
+                <h2>&copy; 2024 Globalbazaar - All Rights Reserved</h2>
+            </div>
+        </footer>
+
+        <!-- Login/Signup Modal -->
+        <div id="auth-modal" class="auth-modal">
+            <div class="auth-modal-content">
+                <!-- Login Form -->
+                <div id="sign-in-form" class="sign-in-container auth-form">
+                    <h1>Log In</h1>
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <button type="button" onclick="login()">Login</button>
+                    <p class="toggle-link" id="switch-to-sign-up">Don't have an account? Sign Up</p>
+                </div>
+
+                <!-- Signup Form -->
+                <div id="sign-up-form" class="sign-up-container auth-form">
+                    <h1>Sign Up</h1>
+                    <input type="text" id="signup-username" placeholder="Username" required>
+                    <input type="email" id="signup-email" placeholder="Email" required>
+                    <input type="password" id="signup-password" placeholder="Password" required>
+                    <button type="button" onclick="signup()">Sign Up</button>
+                    <p class="toggle-link" id="switch-to-login">Already have an account? Log In</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Scripts -->
+    <script src="index2.js"></script>
+</body>
+
+</html>
